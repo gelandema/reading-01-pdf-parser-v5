@@ -1,0 +1,10 @@
+{
+  "_notice": "SYNTHETIC / 合成示例：仅由 selftest.py 临时生成 PDF，不是正式案例或答案。",
+  "case_id": "synthetic-two-column",
+  "output_contract": [
+    {"name": "title", "type": "string"},
+    {"name": "page_count", "type": "integer"},
+    {"name": "paper_md", "type": "string"},
+    {"name": "parse_map", "type": "string"}
+  ]
+}
